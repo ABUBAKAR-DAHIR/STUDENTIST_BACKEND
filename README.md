@@ -134,3 +134,6 @@ Nodemon
 ## 📜 License
 
 This project is licensed under the **MIT License**.
+
+## NOTE
+The repo for the Frontend is: https://github.com/ABUBAKAR-DAHIR/STUDENTIST
