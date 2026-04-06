@@ -12,8 +12,8 @@ const sendMessage = async (req, res) => {
         return res.status(200).json({message: "Message sent succesfully", data: newMessage})
     }
     catch(error){
-        console.log(error)
-        return res.status(500).json({error: 'Server error!'})
+        console.log(error.message)
+        return res.status(500).json({error: error.message})
     }
 }
 
